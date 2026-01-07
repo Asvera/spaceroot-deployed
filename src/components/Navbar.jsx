@@ -23,7 +23,7 @@ export default function Navbar() {
                             <div>
                                 <a href="/" className="flex items-center py-3 px-2 text-gray-900">
                                     <img src={Naklogo} alt="Nak logo" className="naklogo max-h-12 " />
-                                    <span className="font-bold text-white  hover:text-buttond">Nakshatra</span>
+                                    <span className="font-bold text-white  hover:text-buttond">Spaceroot</span>
                                 </a>
                             </div>
 

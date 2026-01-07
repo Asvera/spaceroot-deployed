@@ -1,5 +1,3 @@
-// import { useInView, animated } from '@react-spring/web'
-
 import { useRef } from "react";
 import { motion , useInView } from "framer-motion";
 // import './por.css'
@@ -7,28 +5,6 @@ import { motion , useInView } from "framer-motion";
 import homehead from "../assets/homehead.json"
 
 export default function Por() {
-    // const [ref, springs] = useInView(
-    // //     {
-    // //     from: { x: -100 },
-    // //     to: { x: 0 },
-    // // }
-
-    // () => ({
-    //     from: {
-    //       opacity: 0,
-    //       x: -100,
-    //     },
-    //     to: {
-    //       opacity: 1,
-    //       x: 0,
-    //     },
-    //     config:{
-    //         duration:700
-    //     }
-    //   })
-
-    // )
-
 
     const names = ['James', 'Paul', 'John', 'Ringo'];
 
@@ -53,19 +29,6 @@ export default function Por() {
                 <div className="text-[8vw] font-semibold">Our Heads</div>
                 <div>
                     <div className="grid grid-cols-1 md:grid-cols-4 sm:grid-cols-2 place-items-center gap-8">
-                        {/* {names.map(name=>(
-                            <animated.div className="bg-[#ff6d6d] h-48 w-48 rounded-md" ref={ref} style={springs}>{name}</animated.div>
-                        ))} */}
-                        {/* <animated.div className="bg-indigo-600 h-48 w-48 rounded-md " ref={ref} style={springs}></animated.div>
-                        <animated.div className="bg-indigo-600 h-48 w-48 rounded-md " ref={ref} style={springs}></animated.div>
-                        <animated.div className="bg-indigo-600 h-48 w-48 rounded-md " ref={ref} style={springs}></animated.div>
-                        <animated.div className="bg-indigo-600 h-48 w-48 rounded-md " ref={ref} style={springs}></animated.div> */}
-
-                        {/* <div className="bg-indigo-600 h-48 w-48 rounded-md "></div>
-                        <div className="bg-indigo-600 h-48 w-48 rounded-md "></div>
-                        <div className="bg-indigo-600 h-48 w-48 rounded-md "></div>
-                        <div className="bg-indigo-600 h-48 w-48 rounded-md "></div> */}
-
 
                         {homehead.map((person, index) => (
                             <Section className="bg-indigo-600 h-70 w-70 rounded-md relative" key={index} >

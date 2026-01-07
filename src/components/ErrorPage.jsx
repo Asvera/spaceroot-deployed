@@ -43,7 +43,7 @@ export default function ErrorPage() {
         </div>
 
         <div class="relative w-full mt-8 lg:w-1/2 lg:mt-0">
-          <img class=" w-full lg:h-[32rem] h-80 md:h-96 rounded-lg object-cover " src="https://www.magnacast.com/images/404.gif" alt="404 Image" />
+          <img class=" w-full lg:h-[32rem] h-80 md:h-96 rounded-lg object-cover " src="https://1.bp.blogspot.com/-5zi8pbheGp0/YAcPf87PvTI/AAAAAAAAAPg/Im1NgHaeN4Q00L5a5zAP8_q09U2EVZskwCLcBGAsYHQ/s1600/preview.gif" alt="404 Image" />
         </div>
 
       </div>

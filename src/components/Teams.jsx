@@ -54,41 +54,7 @@ export default function Teams() {
                             </motion.div>
                         ))}
 
-
-                        {/* <div className="bg-indigo-600 h-60 w-60 rounded-md">
-                            <img className="" src="https://www.magnacast.com/images/404.gif" alt="" />
-                            <div className="flex flex-col gap-1">
-                                <h2>Name</h2>
-                                <div className="flex justify-around ">
-                                    <a className="w-8" href=""><img src="https://cdn-icons-png.flaticon.com/512/3991/3991775.png" alt="" /></a>
-                                    <a className="w-8" href=""><img src="https://cdn-icons-png.flaticon.com/512/3059/3059989.png" alt="" /></a>
-                                    <a className="w-8" href=""><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="" /></a>
-                                </div>
-                            </div>
-                        </div> */}
-
-
-
-                        {/* <div>
-                            <h2>Tech Team</h2>
-                            <ul>
-                                {jsonData.techTeam.map((member, index) => (
-                                    <li key={index}>
-                                        <p>Name: {member.name}</p>
-                                        <p>Email: {member.email}</p>
-                                    </li>
-                                ))}
-                            </ul>
-                            <h2>Content Team Head</h2>
-                            <ul>
-                                {jsonData.contentTeamHead.map((member, index) => (
-                                    <li key={index}>
-                                        <p>Name: {member.name}</p>
-                                        <p>Email: {member.email}</p>
-                                    </li>
-                                ))}
-                            </ul>
-                        </div> */}
+     
 
                     </div>
                 </div>
